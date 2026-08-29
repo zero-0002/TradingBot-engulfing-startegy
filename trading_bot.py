@@ -7,6 +7,8 @@ from apscheduler.schedulers.blocking import BlockingScheduler
 import data_preparation as dp  # Importing functions from data_preparation.py
 import config  # Importing configurations from config.py
 
+import utils.transport
+import utils.session
 # Function to retrieve the last n candles from the OANDA market
 def get_candles(n):
     client = CandleClient(config.access_token, real=False)
